@@ -1,0 +1,13 @@
+{
+  "name": "tevm-contract-reference",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tevm/contract": "1.0.1",
+    "@tevm/utils": "1.0.0-next.148",
+    "@tevm/errors": "1.0.0-next.148"
+  },
+  "scripts": {
+    "compare": "bash compare.sh"
+  }
+}

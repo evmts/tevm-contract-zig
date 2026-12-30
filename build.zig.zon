@@ -1,0 +1,13 @@
+.{
+    .name = .tevm_contract,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.1",
+    .fingerprint = 0xd600256f590c8fa1,
+    .dependencies = .{
+        .abitype = .{
+            .url = "https://github.com/smithersai/abitype-zig/archive/7a338579a4240f022eeb0c3add0ad4584d4b6a17.tar.gz",
+            .hash = "abitype-0.2.0-yodD7A6PAQCX9nPwpd2hkbQXkBtzBa7Aw1S8TkM7Rq-0",
+        },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "examples", "tests", "README.md", "CHANGELOG.md", "LICENSE" },
+}
